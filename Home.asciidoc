@@ -1,0 +1,4 @@
+Welcome to the strongComming wiki!
+<?php
+ echo "hello world";
+?>
